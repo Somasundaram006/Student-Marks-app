@@ -1,0 +1,33 @@
+export const fetchStudents = async () => {
+  // Simulated student data (API 1)
+  return [
+    { id: 1, name: "John" },
+    { id: 2, name: "Sara" },
+    { id: 3, name: "Alex" },
+    { id: 4, name: "Priya" },
+    { id: 5, name: "Rahul" },
+    { id: 6, name: "Emma" },
+    { id: 7, name: "Daniel" },
+    { id: 8, name: "Sophia" },
+    { id: 9, name: "Michael" },
+    { id: 10, name: "Olivia" },
+    { id: 11, name: "Noah" },
+    { id: 12, name: "Ava" },
+    { id: 13, name: "Liam" },
+    { id: 14, name: "Mia" },
+    { id: 15, name: "Jacob" },
+    { id: 16, name: "Ella" },
+    { id: 17, name: "Ethan" },
+    { id: 18, name: "Isabella" },
+    { id: 19, name: "James" },
+    { id: 20, name: "Charlotte" },
+    { id: 21, name: "Henry" },
+    { id: 22, name: "Grace" },
+    { id: 23, name: "David" },
+    { id: 24, name: "Emily" },
+    { id: 25, name: "Lucas" },
+    { id: 26, name: "Daniel" },
+    { id: 27, name: "Sophia" },
+    { id: 28, name: "Michael" },
+  ];
+};

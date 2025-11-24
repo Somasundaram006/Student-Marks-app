@@ -1,0 +1,33 @@
+export const fetchMarks = async () => {
+  // Simulated marks data (API 2)
+  return [
+    { id: 1, mark1: 78, mark2: 82, mark3: 90 },
+    { id: 2, mark1: 68, mark2: 75, mark3: 88 },
+    { id: 3, mark1: 80, mark2: 85, mark3: 79 },
+    { id: 4, mark1: 92, mark2: 89, mark3: 95 },
+    { id: 5, mark1: 55, mark2: 65, mark3: 60 },
+    { id: 6, mark1: 77, mark2: 70, mark3: 83 },
+    { id: 7, mark1: 69, mark2: 72, mark3: 75 },
+    { id: 8, mark1: 88, mark2: 90, mark3: 92 },
+    { id: 9, mark1: 61, mark2: 63, mark3: 58 },
+    { id: 10, mark1: 93, mark2: 87, mark3: 85 },
+    { id: 11, mark1: 70, mark2: 76, mark3: 72 },
+    { id: 12, mark1: 89, mark2: 91, mark3: 86 },
+    { id: 13, mark1: 65, mark2: 69, mark3: 72 },
+    { id: 14, mark1: 74, mark2: 78, mark3: 82 },
+    { id: 15, mark1: 84, mark2: 88, mark3: 80 },
+    { id: 16, mark1: 90, mark2: 85, mark3: 88 },
+    { id: 17, mark1: 73, mark2: 75, mark3: 78 },
+    { id: 18, mark1: 81, mark2: 83, mark3: 79 },
+    { id: 19, mark1: 66, mark2: 70, mark3: 68 },
+    { id: 20, mark1: 95, mark2: 93, mark3: 96 },
+    { id: 21, mark1: 62, mark2: 64, mark3: 59 },
+    { id: 22, mark1: 76, mark2: 78, mark3: 80 },
+    { id: 23, mark1: 85, mark2: 82, mark3: 87 },
+    { id: 24, mark1: 91, mark2: 94, mark3: 90 },
+    { id: 25, mark1: 67, mark2: 71, mark3: 73 },
+    { id: 26, mark1: 69, mark2: 72, mark3: 75 },
+    { id: 27, mark1: 88, mark2: 90, mark3: 92 },
+    { id: 28, mark1: 61, mark2: 63, mark3: 58 },
+  ];
+};
